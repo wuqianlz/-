@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Backgesture</string>
+    <string name="accessibility_service_description">Edge swipe back gesture</string>
+</resources>
